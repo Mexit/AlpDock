@@ -1,5 +1,5 @@
 env:
-  version: 3.24
+  version: 3.25
 
 name: Alpine ISO Builder
 
@@ -8,9 +8,9 @@ on:
 
 jobs:
   build_ISOs:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     container:
-      image: alpine:3.24
+      image: alpine:3.25
 
     steps:
       - name: Install software
