@@ -6,7 +6,7 @@ profile_podman() {
 	image_ext="iso"
 	arch="aarch64 x86 x86_64 ppc64le riscv64 s390x"
 	output_format="iso"
-	kernel_addons="xtables-addons"
+	kernel_addons=""
 	kernel_flavors="virt"
 	apks="$apks \
 		podman iptables \
