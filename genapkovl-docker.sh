@@ -103,7 +103,8 @@ docker run \
 	--publish=9443:9443 \
 	--restart=always \
 	--name=portainer \
-	portainer/portainer-ce:latest
+	portainer/portainer-ce:latest \
+	--no-setup-token
 EOF
 
 rc_add devfs sysinit
