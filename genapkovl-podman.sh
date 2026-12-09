@@ -61,6 +61,7 @@ bash-completion
 coreutils
 findutils
 iptables
+nftables
 openssh
 podman
 procps
@@ -106,8 +107,10 @@ podman run \
 	--publish=8000:8000 \
 	--publish=9443:9443 \
 	--restart=always \
+	--privileged \
 	--name=portainer \
-	portainer/portainer-ce:latest
+	portainer/portainer-ce:latest \
+	--no-setup-token
 EOF
 
 rc_add devfs sysinit

@@ -9,7 +9,7 @@ profile_podman() {
 	kernel_addons=""
 	kernel_flavors="virt"
 	apks="$apks \
-		podman iptables \
+		podman iptables nftables \
 		bash-completion procps util-linux readline findutils sed coreutils sudo e2fsprogs lvm2"
 	apkovl="genapkovl-podman.sh"
 	hostname="alpdock"
